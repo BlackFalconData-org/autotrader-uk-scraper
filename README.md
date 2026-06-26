@@ -122,7 +122,7 @@ Structured JSON per listing is ready for RAG pipelines, embeddings, and agent wo
 
 ## Output fields
 
-Every listing returns the same 74-field schema. Missing values are `null` — never omitted.
+Every listing returns the same 90-field schema. Missing values are `null` — never omitted.
 
 - `listingId`
 - `listingKey`
@@ -152,6 +152,19 @@ Every listing returns the same 74-field schema. Missing values are `null` — ne
 - `doors`
 - `seats`
 - `owners`
+- `enginePowerBhp`
+- `engineTorqueNm`
+- `accelerationSec`
+- `topSpeedMph`
+- `cylinders`
+- `lengthMm`
+- `widthMm`
+- `heightMm`
+- `wheelbaseMm`
+- `kerbWeightKg`
+- `fuelTankLitres`
+- `bootSpaceSeatsUpLitres`
+- `bootSpaceSeatsDownLitres`
 - `co2Emissions`
 - `insuranceGroup`
 - `taxPerYear`
@@ -198,6 +211,9 @@ Every listing returns the same 74-field schema. Missing values are `null` — ne
 - `source`
 - `contentHash`
 - `changeType`
+- `isRepost`
+- `repostOfId`
+- `repostDetectedAt`
 
 ---
 
@@ -207,22 +223,22 @@ One object per listing. Here is a real example from a production run:
 
 ```json
 {
-  "listingId": "5fe34791be66f91f0bdbbaaf2da9da8ceaa9b9b642d196cd6715633261225842",
-  "listingKey": "202605252681294",
-  "url": "https://www.autotrader.co.uk/car-details/202605252681294",
-  "portalUrl": "https://www.autotrader.co.uk/car-details/202605252681294",
+  "listingId": "6055d3dfb69179ecb2b2a4d4f4fd0254ed90ae4e208dbd03040389f5a14e2e46",
+  "listingKey": "202604221782794",
+  "url": "https://www.autotrader.co.uk/car-details/202604221782794",
+  "portalUrl": "https://www.autotrader.co.uk/car-details/202604221782794",
   "listingType": "FEATURED_LISTING",
-  "title": "BMW 6 Series Gran Turismo",
-  "subtitle": "3.0 630d M Sport GT Auto xDrive Euro 6 (s/s) 5dr",
-  "attentionGrabber": "M SPORT PLUS",
+  "title": "BMW X1",
+  "subtitle": "1.5 18i xLine sDrive Euro 6 (s/s) 5dr",
+  "attentionGrabber": "HEATED SEATS | PARKING SENSORS",
   "make": "BMW",
-  "model": "6 Series Gran Turismo",
-  "trim": "M Sport",
-  "year": 2018
+  "model": "X1",
+  "trim": "xLine",
+  "year": 2021
 }
 ```
 
-*Truncated — full records contain 74 fields. See Output fields for the complete schema.*
+*Truncated — full records contain 90 fields. See Output fields for the complete schema.*
 
 **[Try Autotrader UK [$0.75💰/1K] - Car Scraper, Full Detail now — $5 free credit, no credit card →](https://apify.com/blackfalcondata/autotrader-uk-scraper?fpr=1h3gvi)**
 
